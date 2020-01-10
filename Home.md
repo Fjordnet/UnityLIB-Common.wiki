@@ -25,7 +25,12 @@ UnityLIB-Common is organized as follows:
 - Editor: editor windows and property drawers.
 - Enums: common states wrapped into their own enumerations. Examples include [[ButtonState]] (down, hold, up) and [[Direction4]] (up, down, left, right).
 - Events: houses the [[EventDispatcher]] and related scripts.
-- 
+- EventTriggers: custom event triggers that tie into UnityEngine.EventSystems.
+- Extensions: extension methods for common types as well as custom types defined in UnityLIB-Common.
+- Services: 
+- Tweens: wrapper classes around tween behavior and functionality.
+- Types: custom data types.
+- UnityEvents: concrete classes deriving from UnityEvent<T> that provide 
 
 Link to another page [[Link text|PageName]].
 
