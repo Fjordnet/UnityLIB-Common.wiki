@@ -18,7 +18,7 @@ git submodule add https://github.com/Fjordnet/UnityLIB-Common.git Assets/Fjord/U
 
 ## Library Overview
 
-UnityLIB-Common is organized as follows:
+UnityLIB-Common is currently organized as follows. Additional folders for new scripts that do not fit into any of these categories is permissible with adequate reasoning.
 - Attributes: classes derived from System.Attribute or its derived classes.
 - Components: classes derived from UnityEngine.MonoBehaviour.
 - Data: classes intended to encapsulate data as assets. Examples include [[ColorAsset]] and [[CurveAsset]].
@@ -30,10 +30,9 @@ UnityLIB-Common is organized as follows:
 - Services: 
 - Tweens: wrapper classes around tween behavior and functionality.
 - Types: custom data types.
-- UnityEvents: concrete classes deriving from UnityEvent<T> that provide 
+- UnityEvents: concrete classes deriving from UnityEvent<T> that specify common generic parameters.
+- Utilities: 
 
-Link to another page [[Link text|PageName]].
-
-## Contributions
+## Contributing
 
 [Rules for contributing: coding standards, folders, namespaces, etc.]
