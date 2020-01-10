@@ -10,7 +10,7 @@ UnityLIB-Common is a collection of reusable components, extension methods, and u
 
 ###### Installation
 
-1. To make use of UnityLIB-COmmon, add it as a submodule to your Unity project.
+1. To make use of UnityLIB-Common, add it as a submodule to your Unity project.
 
 ```
 git submodule add https://github.com/Fjordnet/UnityLIB-Common.git Assets/Fjord/UnityLIB-Common
@@ -20,7 +20,12 @@ git submodule add https://github.com/Fjordnet/UnityLIB-Common.git Assets/Fjord/U
 
 UnityLIB-Common is organized as follows:
 - Attributes: classes derived from System.Attribute or its derived classes.
-
+- Components: classes derived from UnityEngine.MonoBehaviour.
+- Data: classes intended to encapsulate data as assets. Examples include [[ColorAsset]] and [[CurveAsset]].
+- Editor: editor windows and property drawers.
+- Enums: common states wrapped into their own enumerations. Examples include [[ButtonState]] (down, hold, up) and [[Direction4]] (up, down, left, right).
+- Events: houses the [[EventDispatcher]] and related scripts.
+- 
 
 Link to another page [[Link text|PageName]].
 
