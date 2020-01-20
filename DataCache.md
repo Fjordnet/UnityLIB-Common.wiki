@@ -5,8 +5,25 @@ The DataCache is a service that provides a single point of storage and access fo
 ## Key Components
 ### DataEntry
 
-DataEntry is the base class for DataCache entries. To begin using the DataCache, you must derive a new type from DataEntry and override the Id property. DataEntries can be populated with unique fields or encapsulate existing types used throughout your application.
+DataEntry is the base class for DataCache entries. Everything stored in the DataCache MUST inherit from DataEntry.
 
+Derived types must override the Id property to return a unique value for each datum. [not each type; i.e. Account could have an ID it returns.]. 
+
+Example DataEntry:
+```
+class Account
+{
+	public string id;
+	public string displayName;
+	public Texture2D avatar;
+}
+
+class AccountData : DataEntry
+{
+	public override string Id { return _account.id; }
+	private Account _account;
+}
+```
 ### DataCacheEntry
 
 DataCacheEntry is an extended System.Collections.Generic.Dictionary<string, DataEntry> with additional functionality. [This is a behind-the-scenes class and your'e not expected to to touch this.]
