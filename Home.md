@@ -27,7 +27,7 @@ UnityLIB-Common is currently organized as follows. Additional folders for new sc
 - **Events**: houses the [[EventDispatcher]] and related scripts.
 - **EventTriggers**: custom event triggers that tie into UnityEngine.EventSystems.
 - **Extensions**: extension methods for common types as well as custom types defined in UnityLIB-Common.
-- **Services**: classes that provide specific services meant to be accessed application wide. Examples include ExternalConfiguration and DataCache.
+- **Services**: classes that provide specific services meant to be accessed application wide. Examples include [[ExternalConfiguration]] and [[DataCache]].
 - **Tweens**: wrapper classes around tween behavior and functionality.
 - **Types**: custom data types.
 - **UnityEvents**: concrete classes deriving from UnityEvent<T> that specify common generic parameters.
