@@ -35,4 +35,6 @@ UnityLIB-Common is currently organized as follows. Additional folders for new sc
 
 ## Contributing
 
-[Rules for contributing: coding standards, folders, namespaces, etc.]
+Make sure to fork the repository and make your contributions there, then submit a pull request. If approved, it will be merged into the master branch.
+
+Be sure to follow all existing standards for code style, namespaces, and folder structure.
