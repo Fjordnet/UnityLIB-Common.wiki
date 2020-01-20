@@ -1,6 +1,6 @@
 # PersistentServices
 
-PersistentServices is a 
+PersistentServices provides a single common point of access for all services throughout a project. This mitigates the need for separate singletons for each individual service.
 
 # Setup
 
@@ -10,9 +10,19 @@ PersistentServices is a
 
 # Usage
 
-* Call PersistentServices.GetService<T>() to retrieve the desired service.
+* Call `PersistentServices.GetService<T>()` to retrieve the desired service.
 
 # Example
 
 ```
+class DataCacheService
+{
+	public DataCache dataCache;
+}
+
+...
+
+DataCacheService dataCacheService = PersistentServices.GetService<DataCacheService>();
+AccountData accountData = dataCacheService.dataCache.GetData<AccountData>("123");
+
 ```
