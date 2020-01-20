@@ -1,8 +1,14 @@
 # EventDispatcher
 
-EventDispatcher is a pub/sub event system that provides asynchronous messaging between classes to mitigate hard dependencies. 
+EventDispatcher is a pub/sub event system that provides asynchronous messaging between classes. It is strongly recommended that mid- to large-size projects make use of EventDispatcher or another messaging system in order to mitigate the number of hard class-to-class dependencies.
 
-## Example Usage
+## Usage Guide
+
+* When used in MonoBehaviours, it is recommended to call RegisterListener in OnEnable and UnregisterListener in OnDisable to ensure that no event handler methods are being called while the object is inactive.
+* Always be sure to error-check your casting operations in the event handler methods.
+* While not strictly required, defining string literals like event names in a static class eliminates errors due to typographical mistakes and ensures that changes are quick and simple.
+
+## Example Code
 
 ```
 class ExampleSender : MonoBehaviour
