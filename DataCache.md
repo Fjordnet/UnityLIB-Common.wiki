@@ -47,4 +47,4 @@ AccountData accountData = dataCache.GetData<T>("123");
 
 ```
 
-[Add this as a field of another class and call Insert, then Get. Can wrap a singleton or a service around it or whatever. Have fun.]
+There are no assumptions or expectations on the usage of DataCache within your project. DataCache is not a singleton, so you may have as many as needed. You may also wrap DataCache into a singleton or other dependency management system if you do want to ensure only one instance.
