@@ -10,7 +10,7 @@ PersistentServices provides a single common point of access for all services thr
 
 # Usage
 
-* Call `PersistentServices.GetService<T>()` to retrieve the desired service.
+* Call the static method `PersistentServices.GetService<T>()` to retrieve the desired service.
 
 # Example
 
