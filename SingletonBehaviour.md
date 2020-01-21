@@ -4,4 +4,4 @@ SingletonBehaviour is a MonoBehaviour with global accessibility through the Inst
 
 # Caveat!
 
-**Think carefully before making your class extend SingletonBehaviour.** If your project already includes multiple singletons, consider using [PersistentServices]] instead.
+**Think carefully before making your class extend SingletonBehaviour.** If your project already includes multiple singletons, consider using [[PersistentServices]] instead.
